@@ -1,20 +1,27 @@
 # Data Engineering & Artificial Intelligence
 
-I am a Master’s student in Data Engineering and Artificial Intelligence with a Bachelor’s degree in Applied Mathematics. I build reproducible data pipelines, analytics workflows, and applied AI projects.
+Master’s student in Data Engineering & Artificial Intelligence at Sup de Vinci, with a Bachelor’s degree in Applied Mathematics. I build data pipelines, evaluate AI models and turn data into actionable insights.
+
+**Seeking a Data / AI apprenticeship in France · Available immediately**
+
+## Project portfolio
+
+| Project | What I built | Key result or deliverable |
+| --- | --- | --- |
+| [JobPilot AI](https://github.com/doria954/jobpilot-ai) | Local-first job-search assistant with data pipelines, matching, document preparation and tracking | Python, FastAPI, SQLite, scheduled workflows and mobile dashboard |
+| [Trivial Pursuit AI Benchmark](https://github.com/doria954/trivial-pursuit-benchmark) | Reproducible LLM evaluation pipeline and analytical dashboards | 5,299 shared questions; 41.65% vs 71.16% accuracy in recorded Gemma runs |
+| [Spotify ETL Prototype](https://github.com/doria954/spotify-etl-pipeline) | Nested JSON exploration, Parquet conversion and SQL analytics | dbt models, DuckDB and Streamlit; public prototype is not yet end-to-end |
+| [AlterData](https://github.com/doria954/alterdata) | Apprenticeship-contract time-series analysis and model backtesting | Naïve baseline outperformed Ridge and Random Forest on mean MAE across four recorded annual backtests |
+
+Each project README offers a recruiter-friendly overview followed by architecture, implementation details and reproducibility limits.
 
 ## Technical skills
 
-- **Data engineering:** Python, SQL, pandas, DuckDB, Parquet, dbt
+- **Data engineering:** Python, SQL, pandas, PyArrow, DuckDB, Parquet, dbt
 - **Analytics and BI:** Power BI, Excel, Power Query, Streamlit
 - **Applied AI:** machine-learning evaluation, evidence-based matching, local and API-backed inference
 - **Engineering practices:** Git, data quality, testing, automation, SQLite
 
-## Portfolio projects
-
-- [**Trivial Pursuit AI Benchmark**](https://github.com/doria954/trivial-pursuit-benchmark) — evaluates two models on the same 5,299 questions: Gemma 3 reached **41.65%** accuracy and Gemma 4 **71.16%** in the recorded runs. The project includes dbt models, statistical analyses, and Streamlit dashboards. Results are run-specific; the public checkout omits most generated answers.
-- [**AlterData**](https://github.com/doria954/alterdata) — four-year backtesting of French apprenticeship-contract trends. The recorded naïve baseline had a **4,468-contract MAE in 2025** and the lowest four-year mean MAE of the three methods.
-- [**JobPilot AI**](https://github.com/doria954/jobpilot-ai) — an authorized-source job-search pipeline with Bronze/Silver processing, evidence-based matching, private application tracking, and a mobile dashboard. No fixed performance score is claimed because sources and criteria change.
-- [**Spotify ETL Prototype**](https://github.com/doria954/spotify-etl-pipeline) — a course prototype combining nested JSON exploration, Parquet, dbt, DuckDB, and Streamlit. Its conversion flow is not yet end-to-end; no performance result is claimed.
 
 ## Collaborative AI project
 
@@ -30,6 +37,6 @@ SIA Pause explores how AI-assisted personalization can make short creative workp
 
 **Scope:** hackathon proof of concept, not a production deployment. The recommendation and adaptation capabilities describe the proposed solution; implementation details and clinical effectiveness have not been independently validated. Original team materials and source code are not redistributed here.
 
-## How to read the project results
+## About the results
 
-Figures are tied to the recorded datasets, model versions, evaluation setup, or backtest snapshots. Each project README separates measured results from implementation scope and known limitations. Dashboard screenshots are included only when authentic, privacy-safe files exist; none were found in the inspected project directories.
+Figures refer to recorded experiments, not general performance guarantees. Project READMEs describe missing data, reproducibility constraints and current limitations. Private candidate records and confidential team materials are not published.
